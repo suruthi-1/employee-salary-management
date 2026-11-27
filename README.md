@@ -29,11 +29,11 @@ A Python Tkinter application for calculating and displaying employee salary deta
 
 ### Employee Dashboard
 
-![Employee Dashboard](Screenshot%202026-09-20%20140915.png)
+![Employee Dashboard](dashboard.png)
 
 ### Salary Calculation Result
 
-![Salary Result](Screenshot%202026-09-20%20140850.png)
+![Salary Result](salary-result.png)
 
 ## How to Run
 
